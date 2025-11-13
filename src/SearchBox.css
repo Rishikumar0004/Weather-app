@@ -1,0 +1,14 @@
+.SearchBox {
+    text-align: center;
+}
+
+#city {
+    background: #beffbe;
+    border: 1px solid #beffbe;
+    padding: 15px 80px 15px 80px;
+}
+#city:hover{
+    background-color: #91fb91;
+}
+
+
