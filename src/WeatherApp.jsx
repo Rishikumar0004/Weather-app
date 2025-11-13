@@ -1,5 +1,5 @@
-import SearchBox from "./searchBox";
-import InfoBox from "./infoBox";
+import SearchBox from "./SearchBox";
+import InfoBox from "./InfoBox";
 import { useState } from "react";
 import "./WeatherApp.css";
 
